@@ -1,0 +1,340 @@
+:root{
+    --primary-color:rgb(255, 146, 73);
+    --font-title:30px;
+    --width:min(100%,1000px);
+    --padding:10px;
+    --magin:0 auto;
+    --high-svg:30px;
+    --width-svg:30px;
+    --padding-svg:5px;
+    --fill:rgb(228, 149, 2);
+    --padding-btn:7px 30px;
+    --secendary-color:white;
+}
+*,
+*::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.navigation{
+    width: var(--width);
+    padding: var(--padding);
+    margin: var(--magin);
+    
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title-web{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.title-web p{
+    font-size: 30px;
+   
+}
+ul{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+li,a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    position: relative;
+    width: 50px;
+
+}
+a::after{
+    content: "";
+    width:100%;
+    height: 1.5px;
+    background-color: var(--primary-color);
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    transform: scaleX(0);
+    transition: transform  0.3s ease;
+    transform-origin: center;
+    z-index: 100;
+}
+a:hover::after{
+    transform: scaleX(1);   
+
+}
+.btn-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:var(--padding-btn);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--secendary-color);
+    letter-spacing: -1;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.btn-nav svg{
+    fill: var(--secendary-color);
+}
+.food-poster{
+    width: var(--width);
+    padding: var(--padding);
+    margin: var(--magin);
+}
+.poster-wraper{
+    width: 100%;
+    height: 300px;
+}
+.text-poster{
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+}
+.poster-title{
+    height: 100%;
+    margin-top: 10px;
+}
+.title-text{
+    color: var(--primary-color);  
+    text-transform: capitalize;
+    font-size: 25px;
+    font-weight: bold;
+}
+.dis-text{
+    text-transform: capitalize;
+    
+}
+.intro-text span{
+    color: var(--primary-color);
+    text-transform: capitalize;
+}
+.intro-text {
+    text-transform: capitalize;
+    font-size: 60px;
+    width: 90%;
+    font-weight: bold;
+}
+.dis-text{
+    margin-top: 10px;
+    width: 50%;
+}
+.btn-poster{
+    width: 50%;
+    justify-content: center;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    position: relative;
+}
+.btn-order{
+    padding: var(--padding-btn);
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    position: relative;
+    background-color: rgba(199, 199, 199, 0.2);
+
+}
+.btn-order svg{
+    position: absolute;
+    padding: 2px;
+    fill: black;
+    top: 7px;
+
+}
+.btn-order::after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-color);
+    transform: scale(0);
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 20px;
+    z-index: -1;
+    transition: transform .1s ease;
+    transform-origin: center;
+}
+.btn-order:hover::after{
+    transform: scaleX(1);
+    border-radius: 20px;
+}
+.btn-explore{
+    padding: var(--padding-btn);
+    border: none;
+    border-radius: 20px;
+    border: 1px solid rgb(177, 177, 177);
+    background-color: rgb(236, 228, 228, 0);
+    font-weight: bold;
+    position: relative;
+}
+.btn-explore::after{
+    content:"";
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-color);
+    transform: scale(0);
+    position: absolute;
+    right:0;
+    top: 0;
+    border-radius: 20px;
+    z-index: -1;
+    transition: transform .1s ease;
+    transform-origin: center;
+}
+.btn-explore:hover::after{
+    transform: scale(1);
+    border-radius: 30px;
+}
+.img{
+    width: 65%;
+    height: 100%;
+    position: relative;
+}
+.img img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.upper{
+    width: 60%;
+    height: 80%;
+    border-radius: 50%;
+    background-color: rgba(255, 166, 1, 0.1);
+    position: absolute;
+    right: -0px;
+    z-index: 0;
+}
+.middle{
+    width: 45%;
+    height: 50%;
+    border-radius: 50%;
+    background-color: rgba(255, 166, 1, 0.1);
+    position: absolute;
+    left: 30px;
+    bottom: 10%;
+    z-index: 0;
+}
+.lower{
+    width: 45%;
+    height: 20%;
+    border-radius: 50%;
+    background-color: rgba(255, 166, 1, 0.1);
+    position: absolute;
+    left: 0px;
+    bottom: 0%;
+    z-index: 0;
+}
+.promote-web{
+    width: var(--width);
+    padding: var(--padding);
+    margin: var(--magin);
+}
+.promote-wraper{
+    background-color:rgb(236, 236, 236,0.2);
+    width: 100%;
+    height: 70px;
+
+}
+.promote-icon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.dise-icon,.moto-icon,.heart-icon{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.dise-icon svg,.moto-icon svg,.heart-icon svg{
+    fill: var(--primary-color);
+}
+
+.pupular-dishes{
+    width: var(--width);
+    padding: var(--padding);
+    margin: var(--magin);
+}
+.pupular-text{
+    width: 50%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    height: 70px;
+}
+.pupular-text::after{
+    content: "";
+    width: 100%;
+    height: 4px;
+    background-color: var(--primary-color);
+    position: absolute;
+    top: 20px;
+    z-index: -1;
+}
+.title-pupular{
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: 800;
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    margin: 0 auto;
+}
+.text-pupular{
+    text-align: center;
+}
+.pupular-food{
+        /* display: grid;
+        grid-template-rows: min(1f,2); */
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+}
+.dish-1,.dish-2,.dish-3,.dish-4{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    box-shadow:5px 5px 10px 0px rgb(218, 218, 218);
+    border-radius: 20px;
+}
+.dish-1>p,.dish-2>p,.dish-3>p,.dish-4>p{
+    text-transform: capitalize;
+    font-size: 14px;
+    margin-left: 10px;
+}
+.dish-1 .price,.dish-2 .price,.dish-3 .price,.dish .price{
+    color: var(--primary-color);
+    font-size: 17px;
+}
+.dish-1 img,.dish-2 img,.dish-3 img,.dish-4 img{
+    width: 100%;
+    height: 150px;
+    border-radius: 20px;
+}
+.dish-1 svg,.dish-2 svg,.dish-3 svg,.dish-4 svg{
+    position: absolute;
+    bottom: 15px;
+    fill: white;
+    right: 15px;
+    background-color: var(--primary-color);
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    padding: 4px;
+}

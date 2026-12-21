@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body id="home">
     <nav class="navigation" aria-label="Main navigation">
@@ -17,13 +17,14 @@
                 <p>Foodie</p>
             </div>
             <ul>
-                <li><a class="home" href="#home">Home</a></li>
-                <li><a href="#popular-dishes">Menu</a></li>
-                <li><a href="#features">About</a></li>
-                <li><a href="#popular-dishes">Gallery</a></li>
+                <li><a class="uder-line" href="foodie.html">Home</a></li>
+                <li><a class="uder-line"  href="Menu.html">Menu</a></li>
+                <li><a class="uder-line"  href="about.html">About</a></li>
+                <li><a class="uder-line"  href="gallery.html">Gallery</a></li>
+                <li><a class="uder-line"  href="contact.html">Contact</a></li>
             </ul>
             <svg style="cursor: pointer;" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="20px" width="20px" fill="black"><path d="M15.94,17l-4.98-4.98q-0.63,0.46-1.37,0.72T8,13q-2.08,0-3.54-1.46T3,8T4.46,4.46T8,3t3.54,1.46T13,8q0,0.84-0.26,1.59t-0.72,1.37L17,15.94L15.94,17ZM8,11.5q1.46,0 2.48-1.02T11.5,8T10.48,5.52T8,4.5T5.52,5.52T4.5,8t1.02,2.48T8,11.5Z"/></svg>
-            <a class="btn-nav" href="#popular-dishes">
+            <a class="btn-nav" href="#menu" aria-label="Order food now">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#"><path d="M4.44,17.56Q4,17.12 4,16.5q0-0.62 0.44-1.06T5.5,15t1.06,0.44T7,16.5T6.56,17.56T5.5,18q-0.62,0-1.06-0.44Zm9,0Q13,17.12 13,16.5q0-0.62 0.44-1.06T14.5,15t1.06,0.44T16,16.5t-0.44,1.06T14.5,18t-1.06-0.44ZM5.27,5.5L7,9.5h6.27l1.71-4H5.27ZM4.63,4H16.5q0.29,0 0.43,0.23t0.03,0.48l-2.32,5.37q-0.18,0.42-0.54,0.67T13.27,11H6.6L5.73,12.5H16V14H5.75q-0.9,0-1.32-0.75t0.01-1.5L5.52,9.88L2.79,3.5H1V2H3.77L4.63,4ZM7,9.5h6.27H7Z"/></svg>
                 <p>Order now</p>
             </a>
@@ -37,22 +38,20 @@
                     <h1 class="intro-text">Delicious food for <span>a better day</span></h1>
                     <p class="dis-text">Fresh ingredients. Great taste. A perfect meal, every time.</p>
                     <div class="btn-poster">
-                        <a class="btn-order" href="#popular-dishes">
-                            Order now
-                        <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg></a>
-                        <a class="btn-explore" href="#popular-dishes">Explore menu</a>
+                        <a  class="btn-order" href="#menu">Order now<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg></a>
+                        <a class="btn-explore" href="#menu">Explore menu</a>
                     </div>
                 </div>
                 <div class="img">
                     <div class="upper"></div>
                     <div class="middle"></div>
                     <div class="lower"></div>
-                    <img src="poster.webp" alt="Burger and fries">
+                    <img src="../picture/poster.webp" alt="Burger and fries">
                 </div>
             </div>
         </div>
     </section>
-    <section class="promote-web" id="features" aria-label="Food highlights">
+    <section class="promote-web" id="about">
         <div class="promote-wraper">
             <div class="promote-icon">
                 <div class="dise-icon">
@@ -63,7 +62,7 @@
                     </div>
                 </div>
                 <div class="moto-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="40px" width="40px" fill="#999999"><path d="M4.23,14.27Q3.5,13.54 3.5,12.5H2v-2Q2,9.25 2.83,8.38T5,7.5H8V11h3l3-3.58V6H11.5V4.5H14q0.65,0 1.07,0.44T15.5,6V7.96L11.71,12.5H8.5q0,1.04-0.73,1.77T6,15T4.23,14.27ZM6.5,11Zm0.21,2.21Q7,12.92 7,12.5H5q0,0.42 0.29,0.71T6,13.5t0.71-0.29ZM4,6.5V5H8V6.5H4Zm9.73,7.77Q13,13.54 13,12.5t0.73-1.77T15.5,10t1.77,0.73T18,12.5t-0.73,1.77T15.5,15t-1.77-0.73Zm2.48-1.06q0.29-0.29 0.29-0.71t-0.29-0.71T15.5,11.5t-0.71,0.29T14.5,12.5t0.29,0.71T15.5,13.5t0.71-0.29ZM3.5,11h3V9H5Q4.38,9 3.94,9.44T3.5,10.5V11Z"/></svg>
+                    <svg  xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="40px" width="40px" fill="#999999"><path d="M4.23,14.27Q3.5,13.54 3.5,12.5H2v-2Q2,9.25 2.83,8.38T5,7.5H8V11h3l3-3.58V6H11.5V4.5H14q0.65,0 1.07,0.44T15.5,6V7.96L11.71,12.5H8.5q0,1.04-0.73,1.77T6,15T4.23,14.27ZM6.5,11Zm0.21,2.21Q7,12.92 7,12.5H5q0,0.42 0.29,0.71T6,13.5t0.71-0.29ZM4,6.5V5H8V6.5H4Zm9.73,7.77Q13,13.54 13,12.5t0.73-1.77T15.5,10t1.77,0.73T18,12.5t-0.73,1.77T15.5,15t-1.77-0.73Zm2.48-1.06q0.29-0.29 0.29-0.71t-0.29-0.71T15.5,11.5t-0.71,0.29T14.5,12.5t0.29,0.71T15.5,13.5t0.71-0.29ZM3.5,11h3V9H5Q4.38,9 3.94,9.44T3.5,10.5V11Z"/></svg>
                     <div class="moto-icon-text">
                         <p style="font-weight: bold;font-size: 15px;letter-spacing: -0.5px;">Fast Delivery</p>
                         <p style="font-size: 15px;color: rgb(145, 145, 145);">Within 30 Min</p>
@@ -79,7 +78,7 @@
             </div>
         </div>
     </section>
-    <section class="pupular-dishes" id="popular-dishes">
+    <section class="pupular-dishes" id="menu">
         <div class="pupular-text">
             <h2 class="title-pupular">Our popular dishes</h2>
             <p class="text-pupular">Taste the happiness in every bite</p>
@@ -88,25 +87,25 @@
             <div class="pupular-food">
                 <div class="dish-1">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg>
-                    <img src="burger.png" alt="Classic burger">
-                    <p>Classic burger</p>
+                    <img src="../picture/burger.png" alt="Classic burger">
+                    <p>classic Burger</p>
                     <p class="price">$8.99</p>
                 </div>
                 <div class="dish-2">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg>
-                    <img src="pizza.png" alt="Pizza">
-                    <p>Pizza</p>
+                    <img src="../picture/pizza.png" alt="Classic pizza">
+                    <p>Classic pizza</p>
                     <p class="price">$12.99</p>
                 </div>
                 <div class="dish-3">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg>
-                    <img src="pasta.png" alt="Pasta">
-                    <p>Pasta</p>
+                    <img src="../picture/pasta.png" alt="Creamy pasta">
+                    <p>Creamy pasta</p>
                     <p class="price">$11.99</p>
                 </div>
                 <div class="dish-4">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#999999"><path d="M13.13,10.75H4V9.25h9.13L8.94,5.06L10,4l6,6l-6,6L8.94,14.94l4.19-4.19Z"/></svg>
-                    <img src="chiken.png" alt="Fried chicken">
+                    <img src="../picture/chiken.png" alt="Fried chicken">
                     <p>Fried chicken</p>
                     <p class="price">$10.99</p>
                 </div>

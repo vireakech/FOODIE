@@ -1,5 +1,5 @@
 :root{
-    --primary-color:rgb(255, 146, 73);
+    --primary-color:rgb(255, 123, 35);
     --font-title:30px;
     --width:min(100%,1000px);
     --padding:10px;
@@ -7,7 +7,7 @@
     --high-svg:30px;
     --width-svg:30px;
     --padding-svg:5px;
-    --fill:rgb(228, 149, 2);
+    --fill:rgb(228, 92, 2);
     --padding-btn:7px 30px;
     --secondary-color:white;
 }
@@ -20,6 +20,21 @@
 }
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    min-width: 320px;
+}
+.navigation,
+.food-poster,
+.promote-web,
+.pupular-dishes {
+    max-width: 1000px;
+}
+.btn-nav {
+    text-decoration: none;
 }
 .navigation{
     width: var(--width);
@@ -39,6 +54,7 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    animation: tran 1s linear infinite alternate;
 }
 .title-web p{
     font-size: 30px;
@@ -52,25 +68,47 @@ body {
 li{
     list-style: none;
 }
+.uder-line{
+    list-style: none;
+}
 .navigation a:not(.btn-nav){
     text-decoration: none;
     color: black;
     position: relative;
+    width: 50px;
+    padding-bottom: 8px;
+    
 }
-.navigation ul a::after{
+.uder-line:focus{
+    border-bottom: 2.5px solid var(--primary-color);
+}
+@keyframes tran{
+    0%{transform: translateY(0px);}
+    100%{transform: translateY(10px);}
+}
+@keyframes tranX{
+    0%{transform: translateX(0px);transform: rotate(-50deg);}
+    100%{transform: translateX(-200px);}
+}
+.moto-icon svg{
+    animation: tranX 2s linear infinite alternate;
+    animation-delay: 1s;
+}
+
+li>a::after{
     content: "";
     width:100%;
     height: 1.5px;
     background-color: var(--primary-color);
     position: absolute;
-    bottom: -8px;
+    bottom: -1.8px;
     left: 0;
     transform: scaleX(0);
     transition: transform  0.3s ease;
     transform-origin: center;
     z-index: 100;
 }
-.navigation ul a:hover::after{
+li>a:hover::after{
     transform: scaleX(1);   
 
 }
@@ -89,9 +127,14 @@ li{
     text-transform: capitalize;
     text-decoration: none;
     cursor: pointer;
+    width: 150px;
 }
 .btn-nav svg{
     fill: var(--secondary-color);
+}
+.btn-nav a{
+   width: 100%;
+   
 }
 .food-poster{
     width: var(--width);
@@ -137,12 +180,19 @@ li{
     width: 70%;
 }
 .btn-poster{
-    width: min(100%, 340px);
+    width: 500px;
+    justify-content: center;
     display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 12px;
+    justify-content: space-evenly;
     margin-top: 20px;
+    position: relative;
+    height: 40px ;
+   
+}
+.btn-poster a{
+    width: 40%;
+    text-align: center;
+    height: 40px ;
 }
 .btn-order{
     padding: var(--padding-btn);
@@ -151,15 +201,24 @@ li{
     font-weight: bold;
     position: relative;
     background-color: rgba(199, 199, 199, 0.2);
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: inherit;
+    color: black;
     text-decoration: none;
-    cursor: pointer;
+    display: flex;
+    gap: 4px;
+    height: 40px ;
+    width: 40%;
+}
+.btn-order:hover{
+    color: aliceblue;
+    fill: white;
 }
 .btn-order svg{
-    flex: none;
+    position: absolute;
+    padding: 2px;
+    fill: black;
+    bottom: 12px;
+    right: 60px;
+
 }
 .btn-order::after{
     content: "";
@@ -187,12 +246,12 @@ li{
     background-color: transparent;
     font-weight: bold;
     position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: inherit;
+    color: black;
     text-decoration: none;
-    cursor: pointer;
+
+}
+.btn-explore:hover{
+    color: white;
 }
 .btn-explore::after{
     content:"";
@@ -364,156 +423,49 @@ li{
     padding: 4px;
 }
 
-a:focus-visible{
-    outline: 3px solid #8a4b00;
-    outline-offset: 3px;
+.dish-1 .price,.dish-2 .price,.dish-3 .price,.dish-4 .price{
+    color: var(--primary-color);
+    font-size: 17px;
 }
 
-@media (max-width: 760px){
-    .nav-bar{
-        flex-wrap: wrap;
-        gap: 12px;
+@media (max-width: 760px) {
+    .nav-bar ul {
+        display: none;
     }
-
-    .navigation ul{
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-        gap: 16px;
-        flex-wrap: wrap;
-        min-width: 0;
-    }
-
-    .poster-wraper{
+    .poster-wraper {
         height: auto;
     }
-
-    .text-poster{
-        align-items: center;
-        gap: 24px;
-    }
-
-    .poster-title{
-        flex: 1;
-    }
-
-    .intro-text{
-        font-size: clamp(36px, 7vw, 52px);
-        width: 100%;
-    }
-
-    .dis-text{
-        width: 100%;
-    }
-
-    .img{
-        width: 48%;
-        height: 250px;
-        flex: none;
-    }
-
-    .promote-wraper{
-        height: auto;
-        padding: 12px;
-    }
-
-    .promote-icon{
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 16px;
-    }
-
-    .pupular-food{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 520px){
-    .text-poster{
+    .text-poster {
         flex-direction: column;
-        align-items: stretch;
+        gap: 20px;
     }
-
-    .img{
+    .poster-title,
+    .img {
         width: 100%;
-        height: 220px;
     }
-
-    .btn-poster{
+    .intro-text {
         width: 100%;
-        flex-wrap: wrap;
+        font-size: 44px;
     }
-
-    .promote-icon{
+    .dis-text,
+    .btn-poster {
+        width: 100%;
+    }
+    .promote-wraper {
+        height: auto;
+        padding: 15px;
+    }
+    .promote-icon {
+        flex-direction: column;
         align-items: flex-start;
-        flex-direction: column;
+        gap: 18px;
     }
-
-    .pupular-text{
-        width: 100%;
-    }
-
-    .pupular-text::after{
-        top: 24px;
-    }
-
-    .title-pupular{
+    .pupular-text {
         width: 90%;
     }
-
-    .pupular-food{
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 380px){
-    .title-web{
-        gap: 8px;
-    }
-
-    .title-web svg{
-        width: 26px;
-        height: 26px;
-    }
-
-    .title-web p{
-        font-size: 20px;
-    }
-
-    .btn-nav{
-        padding: 7px 14px;
-    }
-
-    .intro-text{
-        font-size: clamp(22px, 8vw, 32px);
-    }
-
-    .btn-order,
-    .btn-explore{
-        padding: 7px 12px;
-        font-size: 13px;
-    }
-
-    .dise-icon,
-    .moto-icon,
-    .heart-icon{
-        width: 100%;
-        min-width: 0;
-        gap: 8px;
-    }
-
-    .dise-icon svg,
-    .moto-icon svg,
-    .heart-icon svg{
-        width: 26px;
-        height: 26px;
-        flex: none;
-    }
-
-    .dist-icon-text,
-    .moto-icon-text,
-    .heart-icon-text{
-        min-width: 0;
-        overflow-wrap: anywhere;
+    .pupular-food {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
     }
 }

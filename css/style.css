@@ -65,17 +65,16 @@ ul{
 li{
     list-style: none;
 }
-.uder-line{
+li>a{
     list-style: none;
     text-decoration: none;
     color: black;
     position: relative;
     width: 50px;
     padding-bottom: 8px;
-    
 }
-.uder-line:focus{
-    border-bottom: 2.5px solid var(--primary-color);
+.active{
+    border-bottom: 2px solid var(--primary-color);
 }
 @keyframes tran{
     0%{transform: translateY(0px);}
@@ -245,6 +244,7 @@ li>a:hover::after{
 }
 .btn-explore:hover{
     color: white;
+    border: none;
 }
 .btn-explore::after{
     content:"";
@@ -460,4 +460,126 @@ li>a:hover::after{
         justify-content: center;
         gap: 20px;
     }
+}
+.menu{
+    width: var(--width);
+    margin: var(--magin);
+    position: relative;
+}
+.menu .text-manu{
+    width: 50%;
+    height: 100%;
+    margin: auto;
+    margin-top: 20px;
+    position: relative;
+}
+.menu .text-manu::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    top: 35px;
+    z-index: -1;
+}
+.menu .title-menu{
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: 900;
+    font-size: 50px;
+    width: 64%;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+}
+.menu .text-title-menu{
+    text-align: center;
+    letter-spacing: .9px;
+    font-size: 20px;
+}
+.menu .menu-btn{
+    width: 100%;
+    height: 70px;
+    margin-top: 20px;
+}
+.menu .menu-btn-wraper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.menu .btn{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+.menu .all,.burger,.pizza,.pasta,.drinks,.dessert{
+    padding: 7px 25px;
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
+    text-transform: capitalize;
+    font-weight: 600;
+    cursor: pointer;
+}
+.menu .all:hover,.burger:hover,.pizza:hover,.pasta:hover,.drinks:hover,.dessert:hover{
+    background-color: var(--primary-color);
+    color: var(--secendary-color);
+}
+ .food-1 img{
+    height: 150px;
+    width: 230px;
+    border-radius: 20px;
+}
+.manu-food{
+    width: 100%; 
+    background-color: rgb(52, 69, 85);
+    height: 50px;
+}
+.wraper-food-manu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 100%;
+    height: 510px;
+    justify-content: center;
+}
+.food-1{
+    background-color: white;
+    height: 210px;
+    border-radius: 20px;
+    box-shadow: 5px 1px 4px 5px rgb(227, 227, 227,0.2) ;
+}
+.text-food{
+    margin-left: 10px;
+    text-transform: capitalize;  
+    font-size: 12px;
+    margin-top: 5px;
+}
+.price-food{
+    color: var(--primary-color);
+    font-weight: bolder;
+    margin-left:10px ;
+    margin-top: 5px;
+}
+.leaf1{
+    height: 140px;
+    position: absolute;
+    right: 0;
+    bottom: -0px;
+    z-index: -1;
+}
+.leaf2{
+    height: 200px;
+    position: absolute;
+    right: 0;
+    z-index: -1;
+}
+.leaf3{
+    height: 100px;
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+    z-index: -1;
 }

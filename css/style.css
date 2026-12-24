@@ -780,3 +780,85 @@ li>a:hover::after{
     right: 30px;
     transform: rotate(-90deg);
 }
+/* ======================gallary=================== */
+
+.gallary{
+    width: var(--width);
+    margin: var(--magin);
+}
+.gallary .gallary-text-title{
+    width: 100%;
+    height: 150px;
+    margin: 30px auto;
+}
+.gallary .gallary-text{
+    width: 40%;
+    margin: var(--magin);
+    text-align: center;
+    height: 50%;
+    position: relative;
+}
+.gallary-title{
+    font-size: 40px;
+    text-transform: capitalize;
+    font-weight: 900;
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    z-index: 0;
+    margin: 0 auto;
+}
+.gallary-text-title-wraper{
+    height: 100%;
+}
+.gallary-text::after{
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-color);
+    position:absolute;
+    top: 25px;
+    left: 0;
+    z-index: -1;
+}
+.gallary-dis{
+    text-transform: capitalize;
+}
+.gallary-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 50%;
+}
+.gallary-btn button{
+    border-radius: 10px;
+    padding: 7px 25px;
+    font-weight: bold;
+    text-transform: capitalize;
+    border: none;
+}
+.gallary-btn button:hover{
+    color: white;
+    background-color: var(--primary-color);
+}
+.gallary .ctn-gallary{
+    width: 100%;
+}
+.ctn-gallary-wraper{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.gallary .ctn-gallary-wraper img{
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    transform: translateY(10px) ;
+    transition: transform 0.3s ease-in-out ;
+}
+.gallary .ctn-gallary-wraper img:hover{
+    transform: translateY(0px);
+}
+

@@ -776,7 +776,7 @@ li>a:hover::after{
 
 .gallary{
     width: var(--width);
-    margin: var(--magin);
+    margin: 0 auto;
 }
 .gallary .gallary-text-title{
     width: 100%;
@@ -857,7 +857,7 @@ li>a:hover::after{
 /* =================================contact============================== */
 .contact{
     width: var(--width);
-    margin: var(--magin);
+    margin: 0 auto;
     background-color: aliceblue;
 }
 .contact-wraper{

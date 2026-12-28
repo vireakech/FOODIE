@@ -866,7 +866,6 @@ li>a:hover::after{
 .contact{
     width: var(--width);
     margin: 0 auto;
-    background-color: aliceblue;
 }
 .contact-wraper{
     display: flex;
@@ -880,7 +879,6 @@ li>a:hover::after{
 .contact-text-ctn{
     width:40%;
     height: 100%;
-    background-color: antiquewhite;
 }
 .contact-title{
     color: var(--primary-color);
@@ -896,7 +894,15 @@ li>a:hover::after{
     font-size: 15px;
     margin-top: 20px;
 }
-
+.address-contact,.phone-contact,.gmail-contact,.time-contact{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 5px;font-size: 15px;
+}
+.about-contact{
+    padding: 10px;
+}
 .form-contact{
     padding: 20px;
 }
@@ -916,3 +922,40 @@ iframe{
     width: 300px;
     border-radius: 20px;
 }
+.form-contact {
+    max-width: 380px;
+}
+.form-contact-wraper{
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 4px 2px rgb(124, 124, 124,0.1);
+}
+.form-contact-wraper form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.form-contact-wraper input[type="text"  ],
+.form-contact-wraper input[type="email" ],
+.form-contact-wraper textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: rgb(61, 20, 20);
+    outline: none;
+
+}
+input[type="submit"]{
+    padding: 12px;
+    border-radius: 16px;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+

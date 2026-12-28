@@ -624,7 +624,6 @@ li>a:hover::after{
 }
 /* media */
 
-
 /* ================use for about menu ============== */
 .about{
     width: var(--width);
@@ -763,7 +762,7 @@ li>a:hover::after{
 .btn-learn-more-in-mission{
     padding:10px 30px;
     background-color: var(--primary-color);
-    color: var(--secendary-color);
+    color: white;
     text-decoration: none;
     border-radius: 10px;
     font-size: 15px;
@@ -793,7 +792,7 @@ li>a:hover::after{
 }
 .gallary .gallary-text{
     width: 40%;
-    margin: var(--magin);
+    margin: auto;
     text-align: center;
     height: 50%;
     position: relative;
@@ -802,10 +801,10 @@ li>a:hover::after{
     font-size: 40px;
     text-transform: capitalize;
     font-weight: 900;
-    background-color: rgb(255, 255, 255);
     width: 70%;
     z-index: 0;
     margin: 0 auto;
+    background-color: white;
 }
 .gallary-text-title-wraper{
     height: 100%;
